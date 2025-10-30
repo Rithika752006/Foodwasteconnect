@@ -1,0 +1,57 @@
+📌 Project Idea: Food Waste Management & NGO Connect
+
+Problem Statement:
+Every day, a huge amount of food gets wasted in restaurants, hostels, homes, and events. I see this happening regularly in our own hostel, where leftover food often goes to waste. At the same time, many NGOs and needy people struggle to get food. There is no easy system to connect food donors with organizations that can collect and distribute it.
+
+Proposed Solution:
+We will build a web application where:
+
+Users (donors) like hostels, hotels, or households can quickly report when they have leftover food.
+
+NGOs/volunteers near the location will get notified so they can collect and distribute the food to needy people.
+
+The app will act as a bridge between donors and NGOs to reduce food wastage and fight hunger.
+
+Key Features (Frontend scope for now):
+
+🔹 User Login/Signup (Donor/NGO)
+
+🔹 Dashboard/Home Page with two options: “Donate Food” and “Request Food”
+
+🔹 Form Page for Donors to enter food details (type, quantity, pickup location, expiry time, etc.)
+
+🔹 NGO Listing/Map View to show nearby NGOs who can collect food
+
+🔹 Notification/Alert UI (frontend simulation) when a new food donation is posted
+
+🔹 History Page – donors can see their previous donations, NGOs can see collection history
+
+🔹 Contact/Help Page for NGOs and Donors
+
+Tech Stack (Frontend only for now):
+
+Framework: React.js (or as per subject requirement)
+
+Styling: Tailwind CSS / Bootstrap
+
+UI: Simple, clean, and responsive
+
+Future Scope (Beyond frontend):
+
+Real-time notifications to NGOs
+
+Location tracking (Google Maps API)
+
+AI-based prediction of food expiry or surplus events
+
+Analytics (how much food saved, people fed, etc.)
+
+Why This Project?
+
+Inspired by real hostel food wastage that we see daily
+
+Socially impactful and practical
+
+Covers full frontend concepts (forms, navigation, state management, responsive design)
+
+Has clear future expansion for backend & full-stack integration
